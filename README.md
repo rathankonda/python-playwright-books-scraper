@@ -30,17 +30,21 @@ The application scrapes book details across multiple pages, validates and normal
 
 ```text
 project1/
+│
 ├── tests/
 │   ├── test_validators.py
 │   ├── test_exporters.py
 │   └── test_integration.py
+│
 ├── output/
 ├── logs/
+│
 ├── main.py
 ├── scraper.py
 ├── validators.py
 ├── exporters.py
 ├── logger_config.py
+│
 ├── requirements.txt
 ├── README.md
 └── .gitignore
@@ -51,7 +55,7 @@ project1/
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/rathankonda/python-playwright-books-scraper
 cd project1
 ```
 
@@ -88,6 +92,13 @@ Run all tests:
 ```bash
 python -m pytest -v
 ```
+## Project Screenshots
+
+### Successful Scraping Output
+![Terminal Output](screenshots/terminal_output.png)
+
+### Excel Export
+![Excel Output](screenshots/excel_output.png)
 
 ## Test Coverage
 
@@ -108,4 +119,4 @@ Successfully scraped and exported 1,000 book records from Books to Scrape.
 
 Konda Rathan
 
-GitHub: YOUR_GITHUB_PROFILE_URL
+GitHub: https://github.com/rathankonda
