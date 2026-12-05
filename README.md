@@ -95,10 +95,10 @@ python -m pytest -v
 ## Project Screenshots
 
 ### Successful Scraping Output
-![Terminal Output](screenshots/terminal_output.png)
+![Terminal Output](screenshots/terminal-output.png)
 
 ### Excel Export
-![Excel Output](screenshots/excel_output.png)
+![Excel Output](screenshots/excel-output.png)
 
 ## Test Coverage
 
